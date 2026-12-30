@@ -1,174 +1,116 @@
-# 新职位 · 2026-12-29
+# 新职位 · 2026-12-30
 
 每天早上自动抓取过去 24 小时内新发布的 DA / QA 职位。地区：远程、蒙特利尔、GTA。
 
-**今天共 144 条**（远程 9 · 蒙特利尔 41 · GTA 94）。明确要求法语的已去掉 59 条（[去掉了哪些、根据哪句话](data/french-dropped.csv)）。
+**今天共 86 条**（远程 10 · 蒙特利尔 16 · GTA 60）。明确要求法语的已去掉 18 条（[去掉了哪些、根据哪句话](data/french-dropped.csv)）。
 
-各网站：LinkedIn 138 · Indeed 6 · Glassdoor 0 · Google 0
+各网站：LinkedIn 56 · Indeed 30 · Glassdoor 0 · Google 0
 
 「法语」列：**加分** = 法语是加分项；**可能要求** = 提到了法语，但看不出是不是必须，投之前看一眼；**魁省才要求** = 只有在魁北克上班才要求法语，这个职位不在魁北克；**无描述** = 没抓到职位描述，没法判断。空白 = 没提法语。
 
-## 远程（9）
+## 远程（10）
 
 | 类型 | 职位 | 公司 | 地点 | 网站 | 发布 | 法语 | 链接 |
 |---|---|---|---|---|---|---|---|
-| QA | Test Architect With Developer Expertise | RELQ TECHNOLOGIES | Canada | LinkedIn | 2026-12-29 |  | [打开](https://www.linkedin.com/jobs/view/4507039956) |
-| QA | Software Engineer (Remote) | Crewlia | Canada | LinkedIn | 2026-12-29 |  | [打开](https://www.linkedin.com/jobs/view/4507032701) |
-| QA | Software Developer (2+ Years) – AI Code Review | Sovrano AI | Toronto, Ontario, Canada | LinkedIn | 2026-12-29 |  | [打开](https://www.linkedin.com/jobs/view/4506224025) |
-| QA | Business Systems Analyst FCC | Fidelity Canada | Toronto, Ontario, Canada | LinkedIn | 2026-12-29 |  | [打开](https://www.linkedin.com/jobs/view/4489702644) |
-| QA | Remote Software Developer ($200/hr) | Turing | Toronto, Ontario, Canada | LinkedIn | 2026-12-29 |  | [打开](https://www.linkedin.com/jobs/view/4505856282) |
-| QA | Coding Expert, AI Code Reviewer | Clera-US | Toronto, Ontario, Canada | LinkedIn | 2026-12-29 |  | [打开](https://www.linkedin.com/jobs/view/4505871522) |
-| DA | Business Analyst | Provincial Health Services Authority (PHSA) | Remote, Canada | Indeed | 2026-12-28 |  | [打开](https://ca.indeed.com/viewjob?jk=208981cc615f43bd) |
-| QA | Principal QA Analyst FCC | Fidelity Canada | Toronto, Ontario, Canada | LinkedIn | 2026-12-28 |  | [打开](https://www.linkedin.com/jobs/view/4489716110) |
-| DA | Senior Performance Specialist | StackAdapt | Toronto, Ontario, Canada | LinkedIn | 2026-12-28 |  | [打开](https://www.linkedin.com/jobs/view/4498993754) |
+| DA | Human Data Manager, New Grad (Remote) | Crewlia | Canada | LinkedIn | 2026-12-30 |  | [打开](https://www.linkedin.com/jobs/view/4507368681) |
+| DA | Senior Test Analyst | TRI-GLOBAL SOLUTIONS GROUP INC. | Remote, Canada | Indeed | 2026-12-30 |  | [打开](https://ca.indeed.com/viewjob?jk=13b9edbd40889da3) |
+| DA | Clinical Business Analyst (Patient Access) | TRI-GLOBAL SOLUTIONS GROUP INC. | Remote, Canada | Indeed | 2026-12-30 | 加分 | [打开](https://ca.indeed.com/viewjob?jk=8de468ba60036472) |
+| DA | Senior Business Analyst (Clinical Information Systems) | TRI-GLOBAL SOLUTIONS GROUP INC. | Remote, Canada | Indeed | 2026-12-30 | 加分 | [打开](https://ca.indeed.com/viewjob?jk=939b2878b146cef7) |
+| DA | Senior Business Analyst / Change Management Specialist | TRI-GLOBAL SOLUTIONS GROUP INC. | Edmonton, AB, Canada | Indeed | 2026-12-30 |  | [打开](https://ca.indeed.com/viewjob?jk=8b3cb9767c89db6a) |
+| QA | Salesforce QA Analyst / Tester | TRI-GLOBAL SOLUTIONS GROUP INC. | Remote, Canada | Indeed | 2026-12-30 |  | [打开](https://ca.indeed.com/viewjob?jk=7d6b84bc9ec76ef2) |
+| DA | Business Systems & Analytics Lead | Cleanfarms / AgriRÉCUP | Canada | LinkedIn | 2026-12-29 | 加分 | [打开](https://www.linkedin.com/jobs/view/4506230858) |
+| DA | Data Analyst | Impressico Business Solutions | Remote, Canada | Indeed | 2026-12-29 |  | [打开](https://ca.indeed.com/viewjob?jk=04990d39166042f8) |
+| DA | Senior Technical Business Analyst | Luxoft | Remote, Canada | Indeed | 2026-12-29 |  | [打开](https://ca.indeed.com/viewjob?jk=97695bef10e81dee) |
+| DA | Technical Lead Business Analyst | Luxoft | Remote, Canada | Indeed | 2026-12-29 |  | [打开](https://ca.indeed.com/viewjob?jk=fcb1f9ca0c0cead4) |
 
-## 蒙特利尔（41）
-
-| 类型 | 职位 | 公司 | 地点 | 网站 | 发布 | 法语 | 链接 |
-|---|---|---|---|---|---|---|---|
-| QA | QA Analyst | Tecsys Inc. | Montreal, Quebec, Canada | LinkedIn | 2026-12-29 |  | [打开](https://www.linkedin.com/jobs/view/4490244095) |
-| QA | Senior Quality Engineer | Hinge Health | Montreal, Quebec, Canada | LinkedIn | 2026-12-29 |  | [打开](https://www.linkedin.com/jobs/view/4445534662) |
-| DA | Senior Business Value Analytics Advisor | Coveo | Greater Montreal Metropolitan Area | LinkedIn | 2026-12-29 |  | [打开](https://www.linkedin.com/jobs/view/4496488360) |
-| DA | Spécialiste en tarification | Master | Montreal, Quebec, Canada | LinkedIn | 2026-12-29 | 加分 | [打开](https://www.linkedin.com/jobs/view/4496821556) |
-| DA | Spécialiste, efficacité opérationnelle et automatisation | CGI | Montreal, Quebec, Canada | LinkedIn | 2026-12-29 |  | [打开](https://www.linkedin.com/jobs/view/4496850279) |
-| DA | FP&A Manager | Aspire Software | Montreal, Quebec, Canada | LinkedIn | 2026-12-29 |  | [打开](https://www.linkedin.com/jobs/view/4506875758) |
-| DA | Manager Quality Performance and Risk | International Air Transport Association (IATA) | Montreal, Quebec, Canada | LinkedIn | 2026-12-29 |  | [打开](https://www.linkedin.com/jobs/view/4490995989) |
-| DA | Senior Analyst, Quantitative Model Validation (Model Vetting) | TMX Group | Montreal, Quebec, Canada | LinkedIn | 2026-12-29 |  | [打开](https://www.linkedin.com/jobs/view/4418830527) |
-| DA | Principal Data Engineer | PointClickCare | Greater Montreal Metropolitan Area | LinkedIn | 2026-12-29 |  | [打开](https://www.linkedin.com/jobs/view/4498636785) |
-| DA | Financial Planning and Analysis Manager | DART Aerospace | Kirkland, Quebec, Canada | LinkedIn | 2026-12-29 |  | [打开](https://www.linkedin.com/jobs/view/4496699436) |
-| DA | Premier(-ère) conseiller(-ère)*, Risque d'investissement, Marchés liquides et portefeuille global- FR | La Caisse (Caisse de dépôt et placement du Québec) | Montreal, Quebec, Canada | LinkedIn | 2026-12-29 | 无描述 | [打开](https://www.linkedin.com/jobs/view/4456010340) |
-| DA | Financial Analyst | Altasciences | Laval, Quebec, Canada | LinkedIn | 2026-12-29 | 可能要求 | [打开](https://www.linkedin.com/jobs/view/4496885045) |
-| DA | Analyste d’affaires TI - Finance | Sanimax | Montreal, Quebec, Canada | LinkedIn | 2026-12-29 | 无描述 | [打开](https://www.linkedin.com/jobs/view/4491907903) |
-| DA | Business Systems Analyst & Training Specialist | Strathmore Facilities Management Inc | Montréal, QC, Canada | Indeed | 2026-12-29 | 可能要求 | [打开](https://ca.indeed.com/viewjob?jk=3834bab395180e48) |
-| QA | Quality Engineer | FTAI | Montreal, Quebec, Canada | LinkedIn | 2026-12-29 |  | [打开](https://www.linkedin.com/jobs/view/4466317574) |
-| QA | Senior System Analyst (Commercial Banking) | Lorven Technologies Inc. | Montreal, Quebec, Canada | LinkedIn | 2026-12-29 |  | [打开](https://www.linkedin.com/jobs/view/4506222317) |
-| QA | Ingénieur en instrumentation et contrôles - Laval | Kiewit | Laval, Quebec, Canada | LinkedIn | 2026-12-29 | 无描述 | [打开](https://www.linkedin.com/jobs/view/4428087286) |
-| QA | VIE - Requirements Engineer - Montreal, Canada - F/M | RATP Dev | Montreal, Quebec, Canada | LinkedIn | 2026-12-29 | 可能要求 | [打开](https://www.linkedin.com/jobs/view/4490647835) |
-| QA | Manager Quality Assurance and Operational Excellence | International Air Transport Association (IATA) | Montreal, Quebec, Canada | LinkedIn | 2026-12-29 |  | [打开](https://www.linkedin.com/jobs/view/4490997879) |
-| QA | Spécialiste de la sécurité des occupants / Occupant Safety Certification Specialist | Airbus Aircraft | Montreal, Quebec, Canada | LinkedIn | 2026-12-29 | 加分 | [打开](https://www.linkedin.com/jobs/view/4473409894) |
-| QA | Software Developer II | Jeppesen ForeFlight | Montreal, Quebec, Canada | LinkedIn | 2026-12-29 |  | [打开](https://www.linkedin.com/jobs/view/4505847076) |
-| QA | Intern, Derivates Product Sales | Saputo Inc. | Montreal, Quebec, Canada | LinkedIn | 2026-12-29 | 可能要求 | [打开](https://www.linkedin.com/jobs/view/4491545123) |
-| QA | Intern, Derivates Product Sales | Saputo Inc. | Montreal, Quebec, Canada | LinkedIn | 2026-12-29 | 可能要求 | [打开](https://www.linkedin.com/jobs/view/4491539497) |
-| QA | Technicien principal en essais électroniques - haute tension / Senior Electronics Test Technician | Quantum Management Services Ltd. | Montreal, Quebec, Canada | LinkedIn | 2026-12-29 |  | [打开](https://www.linkedin.com/jobs/view/4507050466) |
-| QA | PeopleSoft HRIS Functional Analyst | KYYBA Inc | Montreal, Quebec, Canada | LinkedIn | 2026-12-29 |  | [打开](https://www.linkedin.com/jobs/view/4506206993) |
-| DA | Cyber Security Insights Analyst | AtkinsRéalis | Montreal, Quebec, Canada | LinkedIn | 2026-12-28 | 可能要求 | [打开](https://www.linkedin.com/jobs/view/4503420452) |
-| DA | Senior BSA /Data Migration Specialist | UST | Montreal, Quebec, Canada | LinkedIn | 2026-12-28 |  | [打开](https://www.linkedin.com/jobs/view/4505011965) |
-| DA | Analyst, Data Science & AI developper | Bombardier | Dorval, Quebec, Canada | LinkedIn | 2026-12-28 |  | [打开](https://www.linkedin.com/jobs/view/4447082198) |
-| DA | Human Resources Information System Analyst | HireTalent | Montreal, Quebec, Canada | LinkedIn | 2026-12-28 |  | [打开](https://www.linkedin.com/jobs/view/4503244179) |
-| DA | Accountant Tax & Financial Analysis | DART Aerospace | Kirkland, Quebec, Canada | LinkedIn | 2026-12-28 |  | [打开](https://www.linkedin.com/jobs/view/4496901402) |
-| DA | Senior Analyst, Financial Reporting | Lightspeed Commerce | Montreal, Quebec, Canada | LinkedIn | 2026-12-28 |  | [打开](https://www.linkedin.com/jobs/view/4505047111) |
-| DA | Analyst, Internal Audit | Lightspeed | Montréal, QC, Canada | Indeed | 2026-12-28 | 可能要求 | [打开](https://ca.indeed.com/viewjob?jk=a5c61d54e5312e7d) |
-| QA | Analyst, Quality Assurance | Bombardier | Montreal, Quebec, Canada | LinkedIn | 2026-12-28 | 可能要求 | [打开](https://www.linkedin.com/jobs/view/4465358641) |
-| QA | Analyste assurance qualité (CAT1) / Analyst Quality assurance (CAT1) | Airbus | Montreal, Quebec, Canada | LinkedIn | 2026-12-28 |  | [打开](https://www.linkedin.com/jobs/view/4438805935) |
-| QA | Supplier Quality Assurance Technician | Safran | Mirabel, Quebec, Canada | LinkedIn | 2026-12-28 | 可能要求 | [打开](https://www.linkedin.com/jobs/view/4506883048) |
-| QA | Product Validations Services - Field Test Coordinator | CCM Hockey | Montreal, Quebec, Canada | LinkedIn | 2026-12-28 |  | [打开](https://www.linkedin.com/jobs/view/4506873365) |
-| QA | Calypso Business Analyst - Calypso experience is must | Luxoft | Montreal, Quebec, Canada | LinkedIn | 2026-12-28 |  | [打开](https://www.linkedin.com/jobs/view/4498148408) |
-| QA | Consultant SAP S4/Hana (PP/QM) | Aston Carter | Montreal, Quebec, Canada | LinkedIn | 2026-12-28 |  | [打开](https://www.linkedin.com/jobs/view/4505044145) |
-| QA | Intermediate Software Developer (C#/.NET) - Investment Banking | Tech Talent International | Montreal, Quebec, Canada | LinkedIn | 2026-12-28 |  | [打开](https://www.linkedin.com/jobs/view/4505591110) |
-| QA | Information Technology - IT Systems Analyst | Axelon Services Corporation | Montréal-Ouest, Quebec, Canada | LinkedIn | 2026-12-28 |  | [打开](https://www.linkedin.com/jobs/view/4505599578) |
-| QA | Business Analyst | Themesoft Inc. | Montreal, Quebec, Canada | LinkedIn | 2026-12-28 |  | [打开](https://www.linkedin.com/jobs/view/4506809758) |
-
-## GTA（94）
+## 蒙特利尔（16）
 
 | 类型 | 职位 | 公司 | 地点 | 网站 | 发布 | 法语 | 链接 |
 |---|---|---|---|---|---|---|---|
-| QA | Senior Quality Assurance Analyst | CAA Club Group | Mississauga, Ontario, Canada | LinkedIn | 2026-12-29 |  | [打开](https://www.linkedin.com/jobs/view/4496469841) |
-| QA | RQ11926 – Systems Testing/QA Specialist – Senior | S M Software Solutions Inc | Toronto, Ontario, Canada | LinkedIn | 2026-12-29 |  | [打开](https://www.linkedin.com/jobs/view/4507060126) |
-| QA | Senior Software Engineering - Protocol Operations & Trust | General Motors | Markham, Ontario, Canada | LinkedIn | 2026-12-29 |  | [打开](https://www.linkedin.com/jobs/view/4499289446) |
-| QA | Senior Test/QA Consultants | Yoush Consulting | Toronto, Ontario, Canada | LinkedIn | 2026-12-29 |  | [打开](https://www.linkedin.com/jobs/view/4507023585) |
-| DA | Data Analyst | 407 ETR | Woodbridge, Ontario, Canada | LinkedIn | 2026-12-29 |  | [打开](https://www.linkedin.com/jobs/view/4490945520) |
-| DA | Lead Data Reporting Analyst | SPS Commerce | Toronto, Ontario, Canada | LinkedIn | 2026-12-29 |  | [打开](https://www.linkedin.com/jobs/view/4498642840) |
+| DA | Operations Analyst | MDA Space | Sainte-Anne-de-Bellevue, Quebec, Canada | LinkedIn | 2026-12-30 | 无描述 | [打开](https://www.linkedin.com/jobs/view/4497499448) |
+| DA | Analyste Power BI | Systematix | Montreal, Quebec, Canada | LinkedIn | 2026-12-30 | 无描述 | [打开](https://www.linkedin.com/jobs/view/4506519867) |
+| DA | ANALYSTE DE SOLUTIONS TECHNOLOGIQUES ÉMERGENTES | Chrome Technologies | Montreal, Quebec, Canada | LinkedIn | 2026-12-30 | 无描述 | [打开](https://www.linkedin.com/jobs/view/4506521270) |
+| DA | Business Development Analyst | STA | Montreal, Quebec, Canada | LinkedIn | 2026-12-30 | 加分 | [打开](https://www.linkedin.com/jobs/view/4507341105) |
+| DA | Intern, Finance - Continuous Improvement - January 2027 | Saputo Inc. | Montreal, Quebec, Canada | LinkedIn | 2026-12-30 |  | [打开](https://www.linkedin.com/jobs/view/4490838603) |
+| DA | Stagiaire, Ventes de Produits Dérivés | Saputo Inc. | Montreal, Quebec, Canada | LinkedIn | 2026-12-30 | 无描述 | [打开](https://www.linkedin.com/jobs/view/4490147837) |
+| DA | Actuarial Consultant | Co-operators | Montreal, Quebec, Canada | LinkedIn | 2026-12-30 | 加分 | [打开](https://www.linkedin.com/jobs/view/4483776018) |
+| DA | Senior Actuarial Consultant - Commercial Rate Indications, Programs, and Large Accounts | Wawanesa Insurance | Montreal, Quebec, Canada | LinkedIn | 2026-12-30 |  | [打开](https://www.linkedin.com/jobs/view/4507362562) |
+| DA | Mgr Base Revenue and Analytics | Rogers Communications | Pointe-Claire, Quebec, Canada | LinkedIn | 2026-12-30 |  | [打开](https://www.linkedin.com/jobs/view/4506517342) |
+| DA | Analyste financier | Robert Half | Laval, Quebec, Canada | LinkedIn | 2026-12-30 | 无描述 | [打开](https://www.linkedin.com/jobs/view/4506527501) |
+| DA | Data Quality Analyst (Hebrew needed) | TransPerfect | Montreal, Quebec, Canada | LinkedIn | 2026-12-30 |  | [打开](https://www.linkedin.com/jobs/view/4505383042) |
+| DA | Sr. Manager, CX Research | Pfizer | Montreal, Quebec, Canada | LinkedIn | 2026-12-30 | 无描述 | [打开](https://www.linkedin.com/jobs/view/4507352907) |
+| DA | Analyst, Data Science & AI | Bombardier | Dorval, Quebec, Canada | LinkedIn | 2026-12-29 | 无描述 | [打开](https://www.linkedin.com/jobs/view/4447078203) |
+| DA | Actuarial Consultant - Commercial Auto Pricing | Wawanesa Insurance | Montreal, Quebec, Canada | LinkedIn | 2026-12-29 | 无描述 | [打开](https://www.linkedin.com/jobs/view/4503297092) |
+| DA | Data Management Analyst | Altis | Montreal, Quebec, Canada | LinkedIn | 2026-12-29 | 可能要求 | [打开](https://www.linkedin.com/jobs/view/4506246591) |
+| DA | Business Analyst, FP&A - Anaplan | Groupe Touchette Inc. | Saint-Laurent, QC, Canada | Indeed | 2026-12-29 |  | [打开](https://ca.indeed.com/viewjob?jk=6f0aff7c265f82d7) |
+
+## GTA（60）
+
+| 类型 | 职位 | 公司 | 地点 | 网站 | 发布 | 法语 | 链接 |
+|---|---|---|---|---|---|---|---|
+| DA | Sr. Data Analyst | 407 ETR | Woodbridge, Ontario, Canada | LinkedIn | 2026-12-30 |  | [打开](https://www.linkedin.com/jobs/view/4483255725) |
+| DA | Business Analyst | Uline | Mississauga, Ontario, Canada | LinkedIn | 2026-12-30 |  | [打开](https://www.linkedin.com/jobs/view/4506526403) |
+| DA | Business Analyst | Uline | Etobicoke, Ontario, Canada | LinkedIn | 2026-12-30 | 无描述 | [打开](https://www.linkedin.com/jobs/view/4506525444) |
+| DA | Senior Analyst, Fraud Strategy | Momentum Financial Services Group | Toronto, Ontario, Canada | LinkedIn | 2026-12-30 |  | [打开](https://www.linkedin.com/jobs/view/4483777164) |
+| DA | Operations Analyst | Toronto Hydro | Toronto, Ontario, Canada | LinkedIn | 2026-12-30 |  | [打开](https://www.linkedin.com/jobs/view/4507370051) |
+| DA | Data Science Lead Analyst - Credit Risk-Market Tech - Vice President | Citi | Mississauga, Ontario, Canada | LinkedIn | 2026-12-30 | 无描述 | [打开](https://www.linkedin.com/jobs/view/4506521340) |
+| DA | Manager, Performance and Analytics, Projects | Investment Management Corporation of Ontario (IMCO) | Toronto, Ontario, Canada | LinkedIn | 2026-12-30 |  | [打开](https://www.linkedin.com/jobs/view/4506278103) |
+| DA | Senior Manager, Business Intelligence & Reporting | RBC | Toronto, Ontario, Canada | LinkedIn | 2026-12-30 | 无描述 | [打开](https://www.linkedin.com/jobs/view/4490574038) |
+| DA | Senior AML Specialist | OLG | Toronto, Ontario, Canada | LinkedIn | 2026-12-30 |  | [打开](https://www.linkedin.com/jobs/view/4500097665) |
+| DA | Data Scientist, Fraud Threat Management | Scotiabank | Toronto, Ontario, Canada | LinkedIn | 2026-12-30 | 无描述 | [打开](https://www.linkedin.com/jobs/view/4491196222) |
+| DA | Mgr Base Revenue and Analytics | Rogers Communications | East York, Ontario, Canada | LinkedIn | 2026-12-30 |  | [打开](https://www.linkedin.com/jobs/view/4506515499) |
+| DA | Business Intelligence Analyst (Contract) | BGIS | Markham, Ontario, Canada | LinkedIn | 2026-12-30 |  | [打开](https://www.linkedin.com/jobs/view/4506260722) |
+| DA | Senior Finance Manager – Business Intelligence, Data Analytics & Automation | Husky Technologies | Bolton, Ontario, Canada | LinkedIn | 2026-12-30 |  | [打开](https://www.linkedin.com/jobs/view/4506512789) |
+| DA | RQ12154 – Data Analytical Specialist/Scientist – Senior | S M Software Solutions Inc | Toronto, Ontario, Canada | LinkedIn | 2026-12-30 |  | [打开](https://www.linkedin.com/jobs/view/4507383449) |
+| DA | Business Analyst-Third Party Risk | Kelly | Toronto, Ontario, Canada | LinkedIn | 2026-12-30 |  | [打开](https://www.linkedin.com/jobs/view/4507336512) |
+| DA | Operations Analyst | Toronto Hydro | Toronto, ON, Canada | Indeed | 2026-12-30 |  | [打开](https://ca.indeed.com/viewjob?jk=2881af5db09d15c3) |
+| DA | Engineering Data Analyst | ALSTOM | Toronto, ON, Canada | Indeed | 2026-12-30 |  | [打开](https://ca.indeed.com/viewjob?jk=aec1447cdac07bdc) |
+| DA | Business Intelligence Analyst (Contract) | BGIS | Markham, ON, Canada | Indeed | 2026-12-30 |  | [打开](https://ca.indeed.com/viewjob?jk=5ada8d2ecba25ce2) |
+| DA | Registered Behaviour Analyst (RBA) | Avoria | Toronto, ON, Canada | Indeed | 2026-12-30 |  | [打开](https://ca.indeed.com/viewjob?jk=88fb172e64a4e449) |
+| DA | Senior Business Analyst (BI & Data) | The Fertility Partners | Toronto, ON, Canada | Indeed | 2026-12-30 |  | [打开](https://ca.indeed.com/viewjob?jk=12d0c15312c893fc) |
+| DA | Analyst, Business Risk Management | Scotiabank | Toronto, ON, Canada | Indeed | 2026-12-30 | 加分 | [打开](https://ca.indeed.com/viewjob?jk=8f4f789b6533bdb9) |
+| DA | Business System Analyst | Infosys | Toronto, ON, Canada | Indeed | 2026-12-30 |  | [打开](https://ca.indeed.com/viewjob?jk=a43454a6d0032f5b) |
+| QA | Senior QA Engineer – Manual Testing (API, Mobile, Web, DB) | Apexon | Toronto, Ontario, Canada | LinkedIn | 2026-12-30 | 无描述 | [打开](https://www.linkedin.com/jobs/view/4506517722) |
+| QA | RQ11926 – Systems Testing/QA Specialist – Senior | S M Software Solutions Inc | Toronto, Ontario, Canada | LinkedIn | 2026-12-30 | 无描述 | [打开](https://www.linkedin.com/jobs/view/4507379590) |
+| QA | Quality Assurance Technician (12-Month Contract) | CEVA SANTE ANIMALE | Guelph, Ontario, Canada | LinkedIn | 2026-12-30 |  | [打开](https://www.linkedin.com/jobs/view/4497900040) |
+| QA | Senior QA Analyst (Azure DevOps, Accessibility) | NEXTECHGEN Ltd. | Toronto, ON, Canada | Indeed | 2026-12-30 |  | [打开](https://ca.indeed.com/viewjob?jk=ad5996b6be9e863d) |
+| DA | Senior Data Science | eBay | Toronto, Ontario, Canada | LinkedIn | 2026-12-29 |  | [打开](https://www.linkedin.com/jobs/view/4505311935) |
+| DA | Senior Continuous Improvement Analyst | Quantum Management Services Ltd. | Milton, Ontario, Canada | LinkedIn | 2026-12-29 | 无描述 | [打开](https://www.linkedin.com/jobs/view/4507088897) |
 | DA | Reporting Analyst | CAA Club Group | Vaughan, Ontario, Canada | LinkedIn | 2026-12-29 |  | [打开](https://www.linkedin.com/jobs/view/4496486313) |
-| DA | Senior Business Intelligence Analyst | Resolver, a Kroll Business | Toronto, Ontario, Canada | LinkedIn | 2026-12-29 |  | [打开](https://www.linkedin.com/jobs/view/4496819421) |
-| DA | Marketing Database Analyst | CAA Club Group | Vaughan, Ontario, Canada | LinkedIn | 2026-12-29 |  | [打开](https://www.linkedin.com/jobs/view/4496479507) |
-| DA | Commercial Excellence Lead (Medical) | Stryker | Hamilton, Ontario, Canada | LinkedIn | 2026-12-29 |  | [打开](https://www.linkedin.com/jobs/view/4498653676) |
-| DA | Sr. Commercial Effectiveness Manager - Rare Disease | Novo Nordisk | Mississauga, Ontario, Canada | LinkedIn | 2026-12-29 | 无描述 | [打开](https://www.linkedin.com/jobs/view/4496823151) |
-| DA | Sr. Data Trust & Quality Assurance Analyst | McKesson | Mississauga, Ontario, Canada | LinkedIn | 2026-12-29 |  | [打开](https://www.linkedin.com/jobs/view/4499860202) |
-| DA | Analyst, Financial | Grainger Canada | Vaughan, Ontario, Canada | LinkedIn | 2026-12-29 |  | [打开](https://www.linkedin.com/jobs/view/4499295481) |
-| DA | Collaborative Planning, Forecasting & Replenishment Analyst | Lactalis Canada | Etobicoke, Ontario, Canada | LinkedIn | 2026-12-29 |  | [打开](https://www.linkedin.com/jobs/view/4498829795) |
-| DA | P&C Actuary Analyst II | Allstate Canada | Toronto, Ontario, Canada | LinkedIn | 2026-12-29 |  | [打开](https://www.linkedin.com/jobs/view/4498496618) |
-| DA | Mgr Base Revenue and Analytics | Rogers Communications | Georgetown, Ontario, Canada | LinkedIn | 2026-12-29 |  | [打开](https://www.linkedin.com/jobs/view/4505878377) |
+| DA | Marketing Database Analyst | CAA Club Group | Vaughan, Ontario, Canada | LinkedIn | 2026-12-29 | 无描述 | [打开](https://www.linkedin.com/jobs/view/4496479507) |
+| DA | Engineering Data Analyst | Alstom | Toronto, Ontario, Canada | LinkedIn | 2026-12-29 |  | [打开](https://www.linkedin.com/jobs/view/4505315628) |
+| DA | Marketing Analyst | Medcan | Toronto, Ontario, Canada | LinkedIn | 2026-12-29 |  | [打开](https://www.linkedin.com/jobs/view/4496853510) |
+| DA | System Risk Specialist | Metrolinx | Greater Toronto Area, Canada | LinkedIn | 2026-12-29 |  | [打开](https://www.linkedin.com/jobs/view/4506277060) |
+| DA | Data Science Analyst - Audit AI & Analytics (New or Recent Graduate Opportunity) Immediate Start Date - 1 Year Contract | BMO | Toronto, Ontario, Canada | LinkedIn | 2026-12-29 | 无描述 | [打开](https://www.linkedin.com/jobs/view/4507069410) |
+| DA | Data Scientist III (Financial Crimes Analytics) | TD | Toronto, Ontario, Canada | LinkedIn | 2026-12-29 |  | [打开](https://www.linkedin.com/jobs/view/4507320021) |
+| DA | Business Analyst | SoTalent | Toronto, Ontario, Canada | LinkedIn | 2026-12-29 | 无描述 | [打开](https://www.linkedin.com/jobs/view/4505318516) |
 | DA | Senior Financial Analyst | Elby Professional Recruitment | Vaughan, Ontario, Canada | LinkedIn | 2026-12-29 |  | [打开](https://www.linkedin.com/jobs/view/4506223376) |
-| DA | (Canada) Deal Desk Analyst | PointClickCare | Mississauga, Ontario, Canada | LinkedIn | 2026-12-29 |  | [打开](https://www.linkedin.com/jobs/view/4490902222) |
-| DA | Mgr Base Revenue and Analytics | Rogers Communications | Burlington, Ontario, Canada | LinkedIn | 2026-12-29 |  | [打开](https://www.linkedin.com/jobs/view/4505866712) |
-| DA | Senior Finance Manager – Business Intelligence, Data Analytics & Automation | Husky Technologies | Bolton, Ontario, Canada | LinkedIn | 2026-12-29 |  | [打开](https://www.linkedin.com/jobs/view/4505871656) |
-| DA | RQ12154 – Data Analytical Specialist/Scientist – Senior | S M Software Solutions Inc | Toronto, Ontario, Canada | LinkedIn | 2026-12-29 |  | [打开](https://www.linkedin.com/jobs/view/4507051364) |
+| DA | Senior Manager, Business Performance & Insights | Aviva Canada | Markham, Ontario, Canada | LinkedIn | 2026-12-29 |  | [打开](https://www.linkedin.com/jobs/view/4499014771) |
+| DA | Data Analyst Intern, Equities Execution Consulting – Winter 2027 (Co-op/Internship), Toronto | Cboe Global Markets | Toronto, Ontario, Canada | LinkedIn | 2026-12-29 |  | [打开](https://www.linkedin.com/jobs/view/4499461064) |
 | DA | Manager, Audience Intelligence [18 Month Contract] | Scotiabank | Toronto, Ontario, Canada | LinkedIn | 2026-12-29 |  | [打开](https://www.linkedin.com/jobs/view/4490944614) |
-| DA | Financial/Market Analyst Intern | Semtech | Burlington, Ontario, Canada | LinkedIn | 2026-12-29 |  | [打开](https://www.linkedin.com/jobs/view/4499440584) |
-| DA | Student Analyst, Global Multi-Asset Strategies (Summer 2027, 8 Months) | OMERS | Toronto, Ontario, Canada | LinkedIn | 2026-12-29 |  | [打开](https://www.linkedin.com/jobs/view/4505036904) |
-| DA | Actuarial Consultant | Co-operators | Guelph, Ontario, Canada | LinkedIn | 2026-12-29 | 加分 | [打开](https://www.linkedin.com/jobs/view/4483773184) |
-| DA | Actuarial Analyst/Consultant/Senior Consultant- Financial Engineering & Modeling | Deloitte | Toronto, Ontario, Canada | LinkedIn | 2026-12-29 |  | [打开](https://www.linkedin.com/jobs/view/4499276421) |
-| DA | Customer Replenishment Manager Loblaw/SDM | Kimberly-Clark | Mississauga, Ontario, Canada | LinkedIn | 2026-12-29 |  | [打开](https://www.linkedin.com/jobs/view/4496496070) |
-| DA | Student Analyst, Total Portfolio Management (Summer 2027, 4 Months) | OMERS | Toronto, Ontario, Canada | LinkedIn | 2026-12-29 |  | [打开](https://www.linkedin.com/jobs/view/4505038764) |
-| DA | Senior Data Engineer, Data Platform | EvenUp | Toronto, Ontario, Canada | LinkedIn | 2026-12-29 |  | [打开](https://www.linkedin.com/jobs/view/4496837956) |
-| DA | Category Development Manager | Kruger Products / Produits Kruger | Mississauga, Ontario, Canada | LinkedIn | 2026-12-29 |  | [打开](https://www.linkedin.com/jobs/view/4499281013) |
-| DA | Senior Data Engineer | Euna Solutions | Oakville, Ontario, Canada | LinkedIn | 2026-12-29 |  | [打开](https://www.linkedin.com/jobs/view/4499290717) |
-| DA | Senior Manager, CIO Investment Planning & Portfolio Management | Scotiabank | Toronto, Ontario, Canada | LinkedIn | 2026-12-29 |  | [打开](https://www.linkedin.com/jobs/view/4498643805) |
-| DA | Marketing Analyst | Robert Half | Markham, Ontario, Canada | LinkedIn | 2026-12-29 | 可能要求 | [打开](https://www.linkedin.com/jobs/view/4506229073) |
-| DA | Technical Data Governance Engineer | ADP | Etobicoke, Ontario, Canada | LinkedIn | 2026-12-29 |  | [打开](https://www.linkedin.com/jobs/view/4490164493) |
-| DA | Sr. Business Systems Analyst | Propel Holdings | Toronto, ON, Canada | Indeed | 2026-12-29 |  | [打开](https://ca.indeed.com/viewjob?jk=a131a1781ae258c3) |
-| QA | Senior Software Safety & Mission Assurance Specialist | Kepler Communications Inc. | Greater Toronto and Hamilton Area, Ontario, Canada | LinkedIn | 2026-12-29 |  | [打开](https://www.linkedin.com/jobs/view/4507055235) |
-| QA | Engineer, Test Development | Celestica | Newmarket, Ontario, Canada | LinkedIn | 2026-12-29 |  | [打开](https://www.linkedin.com/jobs/view/4498494681) |
-| QA | Intern, Quality Assurance Ops | Saputo Inc. | Georgetown, Ontario, Canada | LinkedIn | 2026-12-29 |  | [打开](https://www.linkedin.com/jobs/view/4496866157) |
-| QA | Quality Engineering, Lead | Interac Corp. | Toronto, Ontario, Canada | LinkedIn | 2026-12-29 |  | [打开](https://www.linkedin.com/jobs/view/4498632237) |
-| QA | Development & Operations Analyst | CAA Club Group | Vaughan, Ontario, Canada | LinkedIn | 2026-12-29 |  | [打开](https://www.linkedin.com/jobs/view/4496476715) |
-| QA | Systems Analyst/Analyste de systèmes | MDA Space | Brampton, Ontario, Canada | LinkedIn | 2026-12-29 |  | [打开](https://www.linkedin.com/jobs/view/4438364601) |
-| QA | Analyste de système d’affaires, marchés des capitaux | Alithya | Toronto, Ontario, Canada | LinkedIn | 2026-12-29 |  | [打开](https://www.linkedin.com/jobs/view/4490140831) |
-| QA | Workday Domain Analyst – Core HCM (Contract) | RBC | Toronto, Ontario, Canada | LinkedIn | 2026-12-29 |  | [打开](https://www.linkedin.com/jobs/view/4499276293) |
-| QA | Workday Domain Analyst – Core HCM (Contract) | RBC | Mississauga, Ontario, Canada | LinkedIn | 2026-12-29 |  | [打开](https://www.linkedin.com/jobs/view/4499275377) |
-| QA | Sr. Business Systems Analyst | Propel Holdings | Toronto, Ontario, Canada | LinkedIn | 2026-12-29 |  | [打开](https://www.linkedin.com/jobs/view/4507005111) |
-| QA | Sr. Business Systems Analyst | TD | Toronto, Ontario, Canada | LinkedIn | 2026-12-29 |  | [打开](https://www.linkedin.com/jobs/view/4499447761) |
-| QA | Senior Payment Business/System Analyst | Ciklum | Toronto, Ontario, Canada | LinkedIn | 2026-12-29 |  | [打开](https://www.linkedin.com/jobs/view/4497415664) |
-| QA | Sr. Systems Analyst - SAP SD/Logistics Execution | Lactalis Canada | Etobicoke, Ontario, Canada | LinkedIn | 2026-12-29 |  | [打开](https://www.linkedin.com/jobs/view/4498833722) |
-| QA | Rollout Analyst for MDG Vendor – US / Canada Region | BPX | Toronto, Ontario, Canada | LinkedIn | 2026-12-29 | 无描述 | [打开](https://www.linkedin.com/jobs/view/4507033034) |
-| QA | Tester | Trench Group | Scarborough, Ontario, Canada | LinkedIn | 2026-12-29 |  | [打开](https://www.linkedin.com/jobs/view/4499408698) |
-| QA | Student, Platforms, Investment Finance and Operations (Summer 2027, 4 Months) | OMERS | Toronto, Ontario, Canada | LinkedIn | 2026-12-29 |  | [打开](https://www.linkedin.com/jobs/view/4505039744) |
-| QA | Principal Product Engineer | Cadence | Toronto, Ontario, Canada | LinkedIn | 2026-12-29 |  | [打开](https://www.linkedin.com/jobs/view/4505852161) |
-| QA | Senior Business Systems Analyst (ServiceNow) | Interac Corp. | Toronto, Ontario, Canada | LinkedIn | 2026-12-29 |  | [打开](https://www.linkedin.com/jobs/view/4465181202) |
-| QA | Senior Software Engineer, CMS (Modernization of Registry) | AutoTrader.ca | Toronto, Ontario, Canada | LinkedIn | 2026-12-29 | 无描述 | [打开](https://www.linkedin.com/jobs/view/4419077158) |
-| QA | IBM Sterling Developer | Dawn InfoTek | Toronto, Ontario, Canada | LinkedIn | 2026-12-29 |  | [打开](https://www.linkedin.com/jobs/view/4506214567) |
-| QA | CCaaS Engineer | Accenture | Toronto, Ontario, Canada | LinkedIn | 2026-12-29 |  | [打开](https://www.linkedin.com/jobs/view/4461919779) |
-| QA | Failure Analysis & Reliability Technician | Semtech | Burlington, Ontario, Canada | LinkedIn | 2026-12-29 |  | [打开](https://www.linkedin.com/jobs/view/4499281456) |
-| QA | Software Developer | Foresters Financial | Toronto, Ontario, Canada | LinkedIn | 2026-12-29 |  | [打开](https://www.linkedin.com/jobs/view/4473159870) |
-| QA | User Acceptance Testing Analyst | LTM | Mississauga, Ontario, Canada | LinkedIn | 2026-12-28 |  | [打开](https://www.linkedin.com/jobs/view/4505810741) |
-| QA | Testing Coordinator | VySystems | Mississauga, Ontario, Canada | LinkedIn | 2026-12-28 |  | [打开](https://www.linkedin.com/jobs/view/4506812773) |
-| QA | QA Accessibility Tester | Tekgence Inc | Toronto, Ontario, Canada | LinkedIn | 2026-12-28 |  | [打开](https://www.linkedin.com/jobs/view/4505810301) |
-| QA | Salesforce Developer | Epsilon Solutions Ltd. | Toronto, Ontario, Canada | LinkedIn | 2026-12-28 |  | [打开](https://www.linkedin.com/jobs/view/4506860477) |
-| QA | Content QA | Global Technical Talent, an Inc. 5000 Company | Toronto, Ontario, Canada | LinkedIn | 2026-12-28 |  | [打开](https://www.linkedin.com/jobs/view/4503547057) |
-| QA | Senior Salesforce Developer | Raas Infotek | Toronto, Ontario, Canada | LinkedIn | 2026-12-28 |  | [打开](https://www.linkedin.com/jobs/view/4506300015) |
-| QA | Senior Solutions Analyst, Information Technology (Hybrid, Toronto) | Law Society of Ontario | Toronto, Ontario, Canada | LinkedIn | 2026-12-28 |  | [打开](https://www.linkedin.com/jobs/view/4497238313) |
-| QA | Design Assurance Engineer -Machine Vision | Zebra Technologies | Mississauga, Ontario, Canada | LinkedIn | 2026-12-28 |  | [打开](https://www.linkedin.com/jobs/view/4505037411) |
-| DA | Data Analyst | Cardinal Health Canada | Concord, Ontario, Canada | LinkedIn | 2026-12-28 |  | [打开](https://www.linkedin.com/jobs/view/4480696336) |
-| DA | Sr. Analyst Advanced Analytics | Fidelity Canada | Toronto, Ontario, Canada | LinkedIn | 2026-12-28 |  | [打开](https://www.linkedin.com/jobs/view/4444155274) |
-| DA | Workforce Management (WFM) Forecasting Analyst | Lyft | Toronto, Ontario, Canada | LinkedIn | 2026-12-28 |  | [打开](https://www.linkedin.com/jobs/view/4457041153) |
-| DA | Senior Financial Analyst | The Clorox Company | Brampton, Ontario, Canada | LinkedIn | 2026-12-28 |  | [打开](https://www.linkedin.com/jobs/view/4499293034) |
-| DA | Data Scientist | Russell Tobin | Toronto, Ontario, Canada | LinkedIn | 2026-12-28 |  | [打开](https://www.linkedin.com/jobs/view/4505034279) |
-| DA | Senior Business Analyst | Metrolinx | Greater Toronto Area, Canada | LinkedIn | 2026-12-28 |  | [打开](https://www.linkedin.com/jobs/view/4505804477) |
-| DA | Data Scientist II | Intact | Toronto, Ontario, Canada | LinkedIn | 2026-12-28 |  | [打开](https://www.linkedin.com/jobs/view/4417893814) |
-| DA | Product Data Analyst, eCommerce [AQ-32801] | Aquent | Toronto, Ontario, Canada | LinkedIn | 2026-12-28 |  | [打开](https://www.linkedin.com/jobs/view/4504799436) |
-| DA | Senior Consultant, Financial Planning & Analysis (FP&A) | BDO Canada | Greater Toronto Area, Canada | LinkedIn | 2026-12-28 |  | [打开](https://www.linkedin.com/jobs/view/4503791438) |
-| DA | Replenishment Analyst | Pet Valu | Markham, Ontario, Canada | LinkedIn | 2026-12-28 |  | [打开](https://www.linkedin.com/jobs/view/4505811728) |
-| DA | Senior Business Analyst - Process Steward, Category Management | Ontario Power Generation | Oshawa, Ontario, Canada | LinkedIn | 2026-12-28 |  | [打开](https://www.linkedin.com/jobs/view/4502503723) |
-| DA | SAS Python Migration Specialist | LanceSoft, Inc. | Toronto, Ontario, Canada | LinkedIn | 2026-12-28 |  | [打开](https://www.linkedin.com/jobs/view/4504932119) |
-| DA | Sharepoint Developer | LanceSoft, Inc. | Toronto, Ontario, Canada | LinkedIn | 2026-12-28 |  | [打开](https://www.linkedin.com/jobs/view/4504498775) |
-| DA | Senior Sharepoint Developer | Tekgence Inc | Toronto, Ontario, Canada | LinkedIn | 2026-12-28 |  | [打开](https://www.linkedin.com/jobs/view/4505812155) |
-| DA | Senior Financial Analyst | Robert Half | Toronto, Ontario, Canada | LinkedIn | 2026-12-28 |  | [打开](https://www.linkedin.com/jobs/view/4505822077) |
-| DA | ETL Developer | Extend Information Systems Inc. | Markham, Ontario, Canada | LinkedIn | 2026-12-28 |  | [打开](https://www.linkedin.com/jobs/view/4506818591) |
-| DA | Operations Controls Fraud Analyst | Fidelity Canada | Toronto, Ontario, Canada | LinkedIn | 2026-12-28 | 加分 | [打开](https://www.linkedin.com/jobs/view/4473181011) |
-| DA | Research Analyst, Leasing | Marcus & Millichap | Toronto, ON, Canada | Indeed | 2026-12-28 |  | [打开](https://ca.indeed.com/viewjob?jk=fa521b9a4a7739ac) |
-| DA | Analyst, Internal Audit | Lightspeed | Toronto, ON, Canada | Indeed | 2026-12-28 | 可能要求 | [打开](https://ca.indeed.com/viewjob?jk=8699e04bf93d16af) |
-| QA | Senior Quality Assurance Automation Engineer | VySystems | Toronto, Ontario, Canada | LinkedIn | 2026-12-28 |  | [打开](https://www.linkedin.com/jobs/view/4506861134) |
-| QA | Quality Systems Co-op (Waterdown, CAN) | L3Harris Technologies | Waterdown, Ontario, Canada | LinkedIn | 2026-12-28 |  | [打开](https://www.linkedin.com/jobs/view/4466487246) |
-| QA | Senior Automation Test Lead | TechDoQuest | Toronto, Ontario, Canada | LinkedIn | 2026-12-28 |  | [打开](https://www.linkedin.com/jobs/view/4505016493) |
-| QA | Quality Engineer | Linamar Corporation | Guelph, Ontario, Canada | LinkedIn | 2026-12-28 |  | [打开](https://www.linkedin.com/jobs/view/4492194281) |
-| QA | Senior Murex Front Office BA | Luxoft | Toronto, Ontario, Canada | LinkedIn | 2026-12-28 |  | [打开](https://www.linkedin.com/jobs/view/4502745942) |
-| QA | Professional Senior, Engineering - Avionics Systems | Bombardier | Mississauga, Ontario, Canada | LinkedIn | 2026-12-28 |  | [打开](https://www.linkedin.com/jobs/view/4419560407) |
-| QA | Sr. Guidewire ClaimCenter Integration Developer | Galent | Toronto, Ontario, Canada | LinkedIn | 2026-12-28 |  | [打开](https://www.linkedin.com/jobs/view/4505023749) |
-| QA | Guidewire Business Analyst | Themesoft Inc. | Toronto, Ontario, Canada | LinkedIn | 2026-12-28 | 无描述 | [打开](https://www.linkedin.com/jobs/view/4506861136) |
-| QA | Sr. Guidewire PolicyCenter Integration Developer | Galent | Toronto, Ontario, Canada | LinkedIn | 2026-12-28 |  | [打开](https://www.linkedin.com/jobs/view/4505042084) |
+| DA | Data Scientist | BMO | Toronto, Ontario, Canada | LinkedIn | 2026-12-29 |  | [打开](https://www.linkedin.com/jobs/view/4507096987) |
+| DA | Data Science Analyst - Audit AI & Analytics (New or Recent Graduate Opportunity) Immediate Start Date - 1 year Contract | BMO Financial Group | Toronto, ON, Canada | Indeed | 2026-12-29 |  | [打开](https://ca.indeed.com/viewjob?jk=913c71a0782a8928) |
+| DA | Audit Analyst, Summer 2027 (Co-op/Internship) - 4 Months | BMO Financial Group | Toronto, ON, Canada | Indeed | 2026-12-29 |  | [打开](https://ca.indeed.com/viewjob?jk=178f4d026898d0a2) |
+| DA | Data Analyst, Summer 2027 (Co-op/Internship) - 4 Months | BMO Financial Group | Toronto, ON, Canada | Indeed | 2026-12-29 |  | [打开](https://ca.indeed.com/viewjob?jk=b151e8fcf2a5c406) |
+| DA | Analyst, Planning and Forecasting, Summer 2027 (Co-op/Internship) - 4 Months | BMO Financial Group | Toronto, ON, Canada | Indeed | 2026-12-29 |  | [打开](https://ca.indeed.com/viewjob?jk=77af3b7c5b61e0dd) |
+| DA | Data Science Analyst - Audit AI & Analytics, Summer 2027 (Co-op/Internship) - 4 Months | BMO Financial Group | Toronto, ON, Canada | Indeed | 2026-12-29 |  | [打开](https://ca.indeed.com/viewjob?jk=6c29a96b606d2f19) |
+| DA | Risk Analyst, Summer 2027 (Co-op/Internship) - 4 Months | BMO Financial Group | Toronto, ON, Canada | Indeed | 2026-12-29 |  | [打开](https://ca.indeed.com/viewjob?jk=7a90b52a0a0a30c7) |
+| DA | Market Risk Analyst, Summer 2027 (Co-op/Internship) - 4 Months | BMO Financial Group | Toronto, ON, Canada | Indeed | 2026-12-29 |  | [打开](https://ca.indeed.com/viewjob?jk=c0e96a5fa388e830) |
+| DA | Credit Risk Analyst, Summer 2027 (Co-op/Internship) - 4 Months | BMO Financial Group | Toronto, ON, Canada | Indeed | 2026-12-29 |  | [打开](https://ca.indeed.com/viewjob?jk=3013a6b5b08db0eb) |
+| DA | Analyst, Service Desk | Allied Properties REIT | Toronto, ON, Canada | Indeed | 2026-12-29 | 加分 | [打开](https://ca.indeed.com/viewjob?jk=5cabd8f9f3ba5dbc) |
+| DA | Valuation Product Controls Analyst, Summer 2027 (Co-op/Internship) - 8 Months | BMO Financial Group | Toronto, ON, Canada | Indeed | 2026-12-29 |  | [打开](https://ca.indeed.com/viewjob?jk=564691937d9855ff) |
+| DA | Business Systems Analyst - Guidewire | Co-operators | Guelph, ON, Canada | Indeed | 2026-12-29 |  | [打开](https://ca.indeed.com/viewjob?jk=a380f920d755000d) |
+| DA | Risk Governance and Controls Analyst, Summer 2027 (Co-op/Internship) - 4 Months | BMO Financial Group | Toronto, ON, Canada | Indeed | 2026-12-29 |  | [打开](https://ca.indeed.com/viewjob?jk=3248b8ca6606e357) |
+| DA | Data Science Lead Analyst - Credit Risk-Market Tech - Vice President | Citi | Mississauga, ON, Canada | Indeed | 2026-12-29 |  | [打开](https://ca.indeed.com/viewjob?jk=c04597aacde7668d) |
+| QA | Senior Quality Assurance Analyst | Intact | Toronto, Ontario, Canada | LinkedIn | 2026-12-29 | 加分 | [打开](https://www.linkedin.com/jobs/view/4498612984) |
+| QA | Senior Software QA Tester – Oracle Siebel CRM / COTS Application | Amyantek | Greater Toronto Area, Canada | LinkedIn | 2026-12-29 |  | [打开](https://www.linkedin.com/jobs/view/4507087829) |
+| QA | Test Engineer | Dye & Durham Corporation | Toronto, Ontario, Canada | LinkedIn | 2026-12-29 |  | [打开](https://www.linkedin.com/jobs/view/4505311411) |
+| QA | Analyste des systèmes internes - Guidewire | Co-operators Assurance et services financiers | Guelph, Ontario, Canada | LinkedIn | 2026-12-29 | 无描述 | [打开](https://www.linkedin.com/jobs/view/4506225749) |
+| QA | Senior Quality Specialist | Mircom Group of Companies | Vaughan, Ontario, Canada | LinkedIn | 2026-12-29 | 无描述 | [打开](https://www.linkedin.com/jobs/view/4505321008) |
+| QA | Quality Systems Auditor-1 | Magna International | Guelph, Ontario, Canada | LinkedIn | 2026-12-29 |  | [打开](https://www.linkedin.com/jobs/view/4438284117) |
 
 ---
 
 每天的完整列表在 [data](data/) 文件夹里，最新一份是 [data/latest.csv](data/latest.csv)。
 
-更新时间：2026-12-29 10:13（多伦多时间）
+更新时间：2026-12-30 09:32（多伦多时间）
